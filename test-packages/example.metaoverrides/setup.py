@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="example.metaoverrides",
     version="1.0a1",

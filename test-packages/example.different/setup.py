@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="example.different",
     version="1.0a1",

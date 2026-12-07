@@ -3,7 +3,6 @@ from importlib import import_module
 from importlib.metadata import distribution
 from importlib.metadata import PackageNotFoundError
 
-
 try:
     distribution("plone.autoinclude")
     HAS_PLONE_AUTOINCLUDE = True

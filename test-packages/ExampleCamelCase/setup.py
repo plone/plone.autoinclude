@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="ExampleCamelCase",
     version="1.0a1",

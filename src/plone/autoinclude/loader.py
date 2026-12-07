@@ -11,7 +11,6 @@ import os
 import re
 import sys
 
-
 if sys.version_info.major == 3 and sys.version_info.minor < 10:
     from importlib_metadata import entry_points
 else:

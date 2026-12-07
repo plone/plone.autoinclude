@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="example.zopeintegration",
     version="1.0a1",

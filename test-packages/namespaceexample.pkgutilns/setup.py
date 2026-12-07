@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="namespaceexample.pkgutilns",
     version="1.0a1",

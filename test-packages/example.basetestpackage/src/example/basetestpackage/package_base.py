@@ -6,7 +6,6 @@ from importlib.metadata import PackageNotFoundError
 
 import unittest
 
-
 try:
     distribution("plone.autoinclude")
     HAS_PLONE_AUTOINCLUDE = True
