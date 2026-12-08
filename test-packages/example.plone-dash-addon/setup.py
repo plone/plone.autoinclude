@@ -1,6 +1,5 @@
 from setuptools import setup
 
-
 setup(
     name="example.plone-dash-addon",
     version="1.0a1",

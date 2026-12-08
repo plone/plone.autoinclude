@@ -4,7 +4,6 @@ from zope.schema import NativeStringLine
 
 import logging
 
-
 logger = logging.getLogger(__name__)
 
 

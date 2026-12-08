@@ -3,7 +3,6 @@ from .utils import get_configuration_context
 import os
 import unittest
 
-
 # Get directory with test packages.
 test_dir = "test-packages"
 directory = os.path.dirname(__file__)
